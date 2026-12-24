@@ -1,30 +1,30 @@
 # Written by local-athena's release workflow (scripts/packages.sh) for
-# v0.23.33: changes made here are overwritten by the next release.
+# v0.23.34: changes made here are overwritten by the next release.
 class LocalAthena < Formula
   desc "Query AWS load balancer, CloudFront, S3 and other logs with SQL, locally"
   homepage "https://github.com/pcmerc/local-athena"
-  version "0.23.33"
+  version "0.23.34"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/pcmerc/local-athena/releases/download/v0.23.33/local-athena_0.23.33_darwin_arm64.tar.gz"
-      sha256 "e0e0c94ec2e00f13ecd9adeb14a3b2985cb76074df5af674397b46d70330369e"
+      url "https://github.com/pcmerc/local-athena/releases/download/v0.23.34/local-athena_0.23.34_darwin_arm64.tar.gz"
+      sha256 "99685513e6abfbc720c4576266c757040d9ef59a817b571322237d8b5d2e1190"
     end
     on_intel do
-      url "https://github.com/pcmerc/local-athena/releases/download/v0.23.33/local-athena_0.23.33_darwin_amd64.tar.gz"
-      sha256 "d03132db22fe2c7a3bf6d4ccbd851483d12c5768053f0f5f7d78323cfbc19995"
+      url "https://github.com/pcmerc/local-athena/releases/download/v0.23.34/local-athena_0.23.34_darwin_amd64.tar.gz"
+      sha256 "b4ea3b4329f158f286cf871812cc8d44f4a2296ade03185a758eef57b15b9349"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pcmerc/local-athena/releases/download/v0.23.33/local-athena_0.23.33_linux_arm64.tar.gz"
-      sha256 "b43761c763fc2da3885c6d04b4bc2068547b01fd3ea38b475c37618215b94a26"
+      url "https://github.com/pcmerc/local-athena/releases/download/v0.23.34/local-athena_0.23.34_linux_arm64.tar.gz"
+      sha256 "94a6542640492a9e47ff373428dc97bf693fdb93d8cb98d9fe0fc7a0641b7a05"
     end
     on_intel do
-      url "https://github.com/pcmerc/local-athena/releases/download/v0.23.33/local-athena_0.23.33_linux_amd64.tar.gz"
-      sha256 "064fa4eb65959752459c060b811cb513ee3388890374e5c11500b35901109f3a"
+      url "https://github.com/pcmerc/local-athena/releases/download/v0.23.34/local-athena_0.23.34_linux_amd64.tar.gz"
+      sha256 "6415a96d668e2be21018afa3fced16556e0111b112909ed1071fa03e8902e4c4"
     end
   end
 
